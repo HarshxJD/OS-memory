@@ -1,0 +1,11 @@
+2026-11-19 21:23:26,196 INFO RUN module=memory algorithm=FIRST
+2026-11-19 21:32:40,024 INFO RUN module=memory algorithm=FIRST
+2026-11-19 21:32:40,025 INFO RUN module=memory algorithm=BEST
+2026-11-19 21:32:40,025 INFO RUN module=memory algorithm=WORST
+2026-11-19 21:32:50,533 INFO RUN module=paging algorithm=FIFO
+2026-11-19 21:32:57,380 INFO RUN module=paging algorithm=LRU
+2026-11-19 21:33:01,141 INFO RUN module=bankers algorithm=-
+2026-11-19 21:33:06,767 INFO RUN module=disk algorithm=FCFS
+2026-11-19 21:33:09,821 INFO RUN module=scheduling algorithm=FCFS
+2026-11-26 17:19:06,255 INFO TERMINAL RUN module=scheduling algorithm=FCFS
+2026-11-26 17:21:50,559 INFO TERMINAL RUN module=scheduling algorithm=FCFS
